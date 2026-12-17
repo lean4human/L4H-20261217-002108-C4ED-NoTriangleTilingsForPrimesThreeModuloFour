@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-002108-C4ED-NoTriangleTilingsForPrimesThreeModuloFour",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "33be7480cfd0078393892ff8b19a2eb58dbc6f458490c67dc32b4b4ae7c17c90",
+      "source": {
+        "revision": "46035d17755547840c3a70456a267e9cd92dc2db",
+        "path": "README.md",
+        "sha256": "e34d028b2c6c5fa90a18a24e718bfd91d418f3aec90451cfbf985a8660cae8b0",
+        "authors": [
+          "Vico Bonfioli"
+        ],
+        "locator": "Page 2, abstract, opening sentences explicitly stating the folklore conjecture for primes greater than three.",
+        "prior_credit": "Vico Bonfioli records this as a folklore conjecture with unidentified original proposer. Beeson and Grigore Roșu prove the exclusion for every prime greater than three in Theorem 42 of arXiv:2607.23453v4."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every prime $p>3$ with $p\\equiv 3\\pmod{4}$, no triangle in the Euclidean plane can be cut into exactly $p$ mutually congruent triangles.",
+          "title": "Triangle tiling conjecture for primes greater than three and congruent to three modulo four",
+          "value": "Freezing the strict lower bound and the residue class captures the exact nonexistence claim. Three tiles can occur."
+        },
+        "zh": {
+          "statement": "对每个满足 $p>3$ 且 $p\\equiv 3\\pmod{4}$ 的素数 $p$，欧氏平面中不存在能够恰好切成 $p$ 个彼此全等的小三角形的三角形。",
+          "title": "排除大于三且模四余三的素数作为三角形剖分块数",
+          "value": "固定严格下界与余数条件，可以准确表达这项不存在性猜想。三块剖分确实存在。"
+        }
+      }
+    }
+  }
 }
